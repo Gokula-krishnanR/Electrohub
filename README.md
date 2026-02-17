@@ -39,3 +39,44 @@ ecom/
  ├─ cart.html
  ├─ styles.css
  └─ script.js
+# ElectroHub
+
+## Deployment Architecture
+
+This project is deployed on AWS using the following infrastructure:
+
+- 3 x EC2 (Ubuntu 22.04, t2.micro)
+- Nginx Web Server
+- Classic Load Balancer
+- Region: ap-south-1 (Mumbai)
+
+## Deployment Flow
+
+Client
+→ AWS Classic Load Balancer
+→ EC2 Instances (Nginx)
+→ Static Website Files
+
+## Server Setup
+
+1. Launch EC2 Instances
+2. Install Nginx
+3. Clone GitHub Repository
+4. Copy files to /var/www/html
+5. Restart Nginx
+6. Register EC2 instances to Load Balancer
+
+## Access
+
+Application is accessible via Load Balancer DNS:
+
+http://<load-balancer-dns>
+
+## Technology Stack
+
+- HTML
+- CSS
+- JavaScript
+- Nginx
+- AWS EC2
+- AWS Classic Load Balancer
